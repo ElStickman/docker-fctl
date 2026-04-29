@@ -24,4 +24,4 @@ RUN mkdir -p /root/.ssh && printf '%s\n' \
     >> /root/.ssh/config
 
 WORKDIR /work
-CMD ["bash"]
+CMD ["fctl", "init"]
